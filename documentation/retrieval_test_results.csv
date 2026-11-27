@@ -1,0 +1,8 @@
+tipe,query,expected_faq_id,top1_faq_id,top1_question,top1_score,top3_faq_ids,top3_scores,hit@1,hit@3,llm_said_not_found
+jelas,Bagaimana cara membatalkan pesanan yang sudah dibuat?,3.0,3,Bagaimana cara membatalkan pesanan yang sudah dibuat?,0.8298,"[3, 5, 44]","[0.8298, 0.7334, 0.7242]",True,True,False
+jelas,Metode pembayaran apa saja yang tersedia?,17.0,17,Metode pembayaran apa saja yang tersedia?,0.8185,"[17, 22, 20]","[0.8185, 0.7475, 0.7343]",True,True,False
+parafrase,Saldo saya udah kepotong tapi orderan masih dibilang belum lunas,21.0,21,Kenapa pembayaran saya berhasil dipotong tapi status pesanan masih belum terbayar?,0.8047,"[21, 19, 44]","[0.8047, 0.6882, 0.679]",True,True,False
+parafrase,"Lupa kata sandi, gimana caranya biar bisa masuk lagi?",32.0,32,"Saya lupa password akun, bagaimana cara mengaturnya ulang?",0.7912,"[32, 55, 35]","[0.7912, 0.7153, 0.6484]",True,True,False
+parafrase,"Barang yang datang pecah dan penyok, saya harus ngapain?",16.0,16,Apa yang harus dilakukan jika paket diterima dalam kondisi rusak?,0.7621,"[16, 54, 24]","[0.7621, 0.7091, 0.6706]",True,True,False
+di luar KB,Apakah ada program afiliasi untuk influencer yang mau promosi?,,56,Apakah member baru mendapat diskon khusus?,0.6393,"[56, 40, 41]","[0.6393, 0.6379, 0.6186]",,,True
+di luar KB,Bisakah saya membayar menggunakan Bitcoin atau kripto lain?,,22,Apakah bisa membayar menggunakan lebih dari satu metode sekaligus?,0.7097,"[22, 17, 20]","[0.7097, 0.7083, 0.6948]",,,False
